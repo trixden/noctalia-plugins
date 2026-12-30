@@ -1,6 +1,6 @@
 id = "trixden/deepseek_bar"
 name = "DeepSeek Bar"
-version = "1.0.0"
+version = "1.0.1"
 plugin_api = 47
 author = "trixden"
 license = "MIT"

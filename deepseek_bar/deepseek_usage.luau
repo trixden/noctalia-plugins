@@ -356,7 +356,7 @@ end
 
 -- Widget: open the panel for this plugin.
 local function togglePanel()
-  noctalia.togglePanel("coder/deepseek_usage:panel")
+  noctalia.togglePanel("trixden/deepseek_bar:panel")
 end
 
 -- Panel: ask the widget to refresh on the next tick.
