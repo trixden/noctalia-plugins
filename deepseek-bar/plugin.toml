@@ -5,7 +5,7 @@ plugin_api = 47
 author = "trixden"
 license = "MIT"
 dependencies = []
-tags = ["utility", "productivity", "bar", "panel"]
+tags = ["ai", "utility", "productivity", "bar", "panel"]
 icon = "wallet"
 description = "DeepSeek API credit and balance monitor and peak/off-peak API rate for Noctalia shell"
 
