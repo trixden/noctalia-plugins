@@ -1,0 +1,89 @@
+{
+  "error": {
+    "invalid_key": "Неверный или истёкший API-ключ (401)",
+    "no_wallet": "В сводке пользователя не найдено активного кошелька",
+    "parse_failed": "Не удалось разобрать ответ API"
+  },
+  "panel": {
+
+    "current_balance": "Доступный баланс",
+    "open_settings": "Открыть настройки",
+    "refresh_tooltip": "Обновить баланс сейчас",
+    "settings_btn": "Настройки",
+    "title": "Баланс DeepSeek",
+    "unconfigured_desc": "Укажите API-ключ DeepSeek в настройках плагина.",
+    "unconfigured_title": "Требуется API-ключ",
+    "updated_at": "Обновлено",
+    "wallet_info": "Обычный кошелёк"
+  },
+  "peaks": {
+    "ends_in": "закончится через",
+    "off_peak": "Не пик",
+    "peak": "Пик",
+    "starts_in": "начнется через"
+  },
+  "settings": {
+    "api_key": {
+      "description": "API-ключ со страницы platform.deepseek.com/api_keys",
+      "label": "API-ключ DeepSeek"
+    },
+    "key_type": {
+      "description": "При выборе keyring необходимо сначала сохранить ключ в системном хранилище ключей с помощью secret-tool. Команда: \"secret-tool store --label='Deepseek bar API Key' service <имя_сервиса> provider <имя_провайдера>\"",
+      "label": "Тип хранилища ключа",
+      "options": {
+        "noctalia": "Файл конфигурации Noctalia (незашифровано)",
+        "keyring": "Системное хранилище"
+      }
+    },
+    "keyring_service": {
+      "description": "Имя сервиса для хранения API-ключа в системном хранилище",
+      "label": "Имя сервиса хранилища"
+    },
+    "keyring_provider": {
+      "description": "Имя провайдера для хранения API-ключа в системном хранилище",
+      "label": "Имя провайдера хранилища"
+    },
+    "low_balance_threshold": {
+      "description": "Отправлять уведомление, когда баланс опускается ниже этого значения",
+      "label": "Порог предупреждения о низком балансе"
+    },
+    "refresh_minutes": {
+      "description": "Как часто опрашивать API DeepSeek для обновления баланса",
+      "label": "Интервал обновления (минуты)"
+    },
+    "main_currency": {
+      "description": "Выберите главную валюту",
+      "label": "Главная валюта",
+      "options": {
+        "USD": "USD ($)",
+        "CNY": "CNY (¥)",
+        "EUR": "EUR (€)",
+        "GBP": "GBP (£)",
+        "JPY": "JPY (¥)"
+      }
+    },
+    "show_widget_balance": {
+      "label": "Показывать баланс?",
+      "description": "Отображать ли баланс в виджете?"
+    }
+  },
+  "status": {
+    "never": "Никогда",
+    "ok": "Активно",
+    "unconfigured": "API-ключ не задан"
+  },
+  "title": "DeepSeek Usage",
+  "tooltip": {
+    "action": "Действие",
+    "balance": "Текущий баланс",
+    "other_balance": "Баланс",
+    "click_to_configure": "Нажмите, чтобы открыть настройки и задать API-ключ",
+    "last_updated": "Последняя проверка",
+    "status": "Статус API"
+  },
+  "widget": {
+    "error": "Ошибка",
+    "loading": "Проверка...",
+    "no_key": "Задать ключ"
+  }
+}

@@ -1,0 +1,114 @@
+id = "trixden/deepseek_bar"
+name = "DeepSeek Bar"
+version = "1.0.0"
+plugin_api = 47
+author = "trixden"
+license = "MIT"
+dependencies = []
+tags = ["ai", "utility", "productivity", "bar", "panel"]
+icon = "wallet"
+description = "DeepSeek API credit and balance monitor and peak/off-peak API rate for Noctalia shell"
+
+[[widget]]
+id = "bar"
+entry = "widget.luau"
+
+[[widget.setting]]
+key = "show_widget_balance"
+type = "bool"
+label_key = "settings.show_widget_balance.label"
+description_key = "settings.show_widget_balance.description"
+default = true
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 360
+height = 420
+placement = "attached"
+position = "auto"
+
+[[setting]]
+key = "key_type"
+type = "select"
+label_key = "settings.key_type.label"
+description_key = "settings.key_type.description"
+default = "noctalia"
+
+[[setting.options]]
+value = "noctalia"
+label_key = "settings.key_type.options.noctalia"
+
+[[setting.options]]
+value = "keyring"
+label_key = "settings.key_type.options.keyring"
+
+[[setting]]
+key = "api_key"
+type = "string"
+secret = true
+label_key = "settings.api_key.label"
+description_key = "settings.api_key.description"
+default = ""
+visible_when = { key = "key_type", values = ["noctalia"] }
+
+[[setting]]
+key = "keyring_service"
+type = "string"
+label_key = "settings.keyring_service.label"
+description_key = "settings.keyring_service.description"
+default = "deepseek-bar"
+visible_when = { key = "key_type", values = ["keyring"] }
+
+[[setting]]
+key = "keyring_provider"
+type = "string"
+label_key = "settings.keyring_provider.label"
+description_key = "settings.keyring_provider.description"
+default = "deepseek"
+visible_when = { key = "key_type", values = ["keyring"] }
+
+[[setting]]
+key = "refresh_minutes"
+type = "int"
+label_key = "settings.refresh_minutes.label"
+description_key = "settings.refresh_minutes.description"
+default = 15
+min = 1
+max = 1440
+
+[[setting]]
+key = "low_balance_threshold"
+type = "double"
+label_key = "settings.low_balance_threshold.label"
+description_key = "settings.low_balance_threshold.description"
+default = 2.0
+min = 0.0
+max = 100.0
+
+[[setting]]
+key = "main_currency"
+type = "select"
+label_key = "settings.main_currency.label"
+description_key = "settings.main_currency.description"
+default = "USD"
+
+[[setting.options]]
+value = "USD"
+label_key = "settings.main_currency.options.USD"
+
+[[setting.options]]
+value = "CNY"
+label_key = "settings.main_currency.options.CNY"
+
+[[setting.options]]
+value = "EUR"
+label_key = "settings.main_currency.options.EUR"
+
+[[setting.options]]
+value = "GBP"
+label_key = "settings.main_currency.options.GBP"
+
+[[setting.options]]
+value = "JPY"
+label_key = "settings.main_currency.options.JPY"
