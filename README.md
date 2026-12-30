@@ -9,5 +9,5 @@ Language: **English**, [Русский](README_RU.md)
 - "Settings" -> "Plugins" -> "Sources" -> "+ Add source"
 - Enter an ID of your choice (e.g., "trixden")
 - Enter one of the following locations:
-  - **GitHub**: https://github.com/trixden/noctalia-plugins
+  - **Github**: https://github.com/trixden/noctalia-plugins
   - **SourceCraft**: https://git@git.sourcecraft.dev/trixden/noctalia-plugins.git

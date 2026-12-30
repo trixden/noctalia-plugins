@@ -25,7 +25,7 @@ Plugin ID: `trixden/deepseek_bar`
 - **Low balance warning**: If the balance is below the configured threshold, it is displayed in red.
 - **Peak period warning**: Track the peak period (cost x2). The panel icon turns yellow one hour before the start, and red during the peak period.
 - **Detailed panel**: Displays balance information and a timeline of peak periods.
-- **API key storage in system keyring**: Configure key storage in the encrypted system keychain. [Learn more](#system-keyring-setup)
+- **API key storage in system keyring**: Configure key storage in the encrypted system keyring. [Learn more](#system-keyring-setup)
 
 ## Settings
 
