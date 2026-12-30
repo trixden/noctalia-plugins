@@ -1,3 +1,5 @@
+Язык: [English](README.md), **Русский**
+
 # Плагин панели DeepSeek для Noctalia
 
 Отслеживвайте кредиты и баланс DeepSeek API, а также пиковый/непиковый период в [Noctalia shell](https://noctalia.dev).

@@ -1,3 +1,5 @@
+Language: **English**, [Русский](README_RU.md)
+
 # DeepSeek Panel Plugin for Noctalia
 
 Track DeepSeek API credits and balance, as well as peak/off-peak periods in [Noctalia shell](https://noctalia.dev).
