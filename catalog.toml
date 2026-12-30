@@ -1,0 +1,13 @@
+[[plugin]]
+id = "trixden/deepseek_bar"
+name = "DeepSeek Bar"
+version = "1.0.0"
+updated_at = 1784089364
+added_at = 1783912666
+author = "trixden"
+license = "MIT"
+icon = "wallet"
+description = "DeepSeek API credit and balance monitor and peak/off-peak API rate for Noctalia shell"
+deprecated = false
+plugin_api = 47
+tags = ["utility", "productivity", "bar", "panel"]
