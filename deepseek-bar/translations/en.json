@@ -1,0 +1,89 @@
+{
+  "error": {
+    "invalid_key": "Invalid or expired API Key (401)",
+    "no_wallet": "No active wallet found in user summary",
+    "parse_failed": "Failed to parse API response"
+  },
+  "panel": {
+
+    "current_balance": "Available Balance",
+    "open_settings": "Open Settings",
+    "refresh_tooltip": "Refresh balance now",
+    "settings_btn": "Settings",
+    "title": "DeepSeek Balance",
+    "unconfigured_desc": "Please configure your DeepSeek API Key in the plugin settings.",
+    "unconfigured_title": "API Key Required",
+    "updated_at": "Updated",
+    "wallet_info": "Normal Wallet"
+  },
+  "peaks": {
+    "ends_in": "ends in",
+    "off_peak": "Off-peak",
+    "peak": "Peak",
+    "starts_in": "starts in"
+  },
+  "settings": {
+    "api_key": {
+      "description": "API Key from platform.deepseek.com/api_keys",
+      "label": "DeepSeek API Key"
+    },
+    "key_type": {
+      "description": "When keyring is selected, first store the key in the system keyring using secret-tool. Command: \"secret-tool store --label='Deepseek bar API Key' service <service_name> provider <provider_name>\"",
+      "label": "Key storage type",
+      "options": {
+        "noctalia": "Noctalia configuration file (unencrypted)",
+        "keyring": "System keyring"
+      }
+    },
+    "keyring_service": {
+      "description": "Service name used to store the API key in the system keyring",
+      "label": "Keyring service name"
+    },
+    "keyring_provider": {
+      "description": "Service provider name used to store the API key in the system keyring",
+      "label": "Keyring provider name"
+    },
+    "low_balance_threshold": {
+      "description": "Send a desktop notification when balance drops below this amount",
+      "label": "Low balance warning threshold"
+    },
+    "refresh_minutes": {
+      "description": "How often to poll DeepSeek API for balance updates",
+      "label": "Refresh interval (Minutes)"
+    },
+    "main_currency": {
+      "description": "Choose the main currency",
+      "label": "Main currency",
+      "options": {
+        "USD": "USD ($)",
+        "CNY": "CNY (¥)",
+        "EUR": "EUR (€)",
+        "GBP": "GBP (£)",
+        "JPY": "JPY (¥)"
+      }
+    },
+    "show_widget_balance": {
+      "label": "Show balance?",
+      "description": "Should the balance be displayed in the widget?"
+    }
+  },
+  "status": {
+    "never": "Never",
+    "ok": "Active",
+    "unconfigured": "API key not set"
+  },
+  "title": "DeepSeek Usage",
+  "tooltip": {
+    "action": "Action",
+    "balance": "Current Balance",
+    "other_balance": "Balance",
+    "click_to_configure": "Click to open settings and set API Key",
+    "last_updated": "Last checked",
+    "status": "API status"
+  },
+  "widget": {
+    "error": "Error",
+    "loading": "Checking...",
+    "no_key": "Set key"
+  }
+}
