@@ -1,0 +1,88 @@
+{
+  "error": {
+    "invalid_key": "API 密钥无效或已过期 (401)",
+    "no_wallet": "用户摘要中未找到活跃钱包",
+    "parse_failed": "解析 API 响应失败"
+  },
+  "panel": {
+    "current_balance": "可用余额",
+    "open_settings": "打开设置",
+    "refresh_tooltip": "立即刷新余额",
+    "settings_btn": "设置",
+    "title": "DeepSeek 余额",
+    "unconfigured_desc": "请在插件设置中配置 DeepSeek API 密钥。",
+    "unconfigured_title": "需要 API 密钥",
+    "updated_at": "更新于",
+    "wallet_info": "普通钱包"
+  },
+  "peaks": {
+    "ends_in": "距离结束还有",
+    "off_peak": "非高峰",
+    "peak": "高峰",
+    "starts_in": "距离开始还有"
+  },
+  "settings": {
+    "api_key": {
+      "description": "来自 platform.deepseek.com/api_keys 的 API 密钥",
+      "label": "DeepSeek API 密钥"
+    },
+    "key_type": {
+      "description": "选择 keyring 时，需先使用 secret-tool 将密钥保存到系统密钥环中。命令：\"secret-tool store --label='Deepseek bar API Key' service <service_name> provider <provider_name>\"",
+      "label": "密钥存储类型",
+      "options": {
+        "noctalia": "Noctalia 配置文件（未加密）",
+        "keyring": "系统密钥环"
+      }
+    },
+    "keyring_service": {
+      "description": "用于在系统密钥环中存储 API 密钥的服务名称",
+      "label": "密钥环服务名称"
+    },
+    "keyring_provider": {
+      "description": "用于在系统密钥环中存储 API 密钥的服务提供商名称",
+      "label": "密钥环提供商名称"
+    },
+    "low_balance_threshold": {
+      "description": "当余额低于此金额时发送桌面通知",
+      "label": "低余额警告阈值"
+    },
+    "refresh_minutes": {
+      "description": "轮询 DeepSeek API 以更新余额的频率",
+      "label": "刷新间隔（分钟）"
+    },
+    "main_currency": {
+      "description": "选择主要货币",
+      "label": "主要货币",
+      "options": {
+        "USD": "USD ($)",
+        "CNY": "CNY (¥)",
+        "EUR": "EUR (€)",
+        "GBP": "GBP (£)",
+        "JPY": "JPY (¥)"
+      }
+    },
+    "show_widget_balance": {
+      "label": "显示余额？",
+      "description": "是否在小组件中显示余额？"
+    }
+  },
+  "status": {
+    "never": "从未",
+    "ok": "活跃",
+    "unconfigured": "未设置 API 密钥"
+  },
+  "title": "DeepSeek 用量",
+  "tooltip": {
+    "action": "操作",
+    "balance": "当前余额",
+    "other_balance": "余额",
+    "click_to_configure": "点击打开设置并设置 API 密钥",
+    "last_updated": "上次检查",
+    "status": "API 状态"
+  },
+  "widget": {
+    "error": "错误",
+    "loading": "检查中...",
+    "no_key": "设置密钥"
+  }
+}

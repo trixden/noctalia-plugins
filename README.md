@@ -1,4 +1,4 @@
-Language: **English**, [Русский](README_RU.md)
+Language: **English**, [Русский](README_RU.md), [简体中文](README_ZH-HANS.md)
 
 # Plugin catalog for [Noctalia shell](https://noctalia.dev)
 

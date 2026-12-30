@@ -1,4 +1,4 @@
-Язык: [English](README.md), **Русский**
+Язык: [English](README.md), **Русский**, [简体中文](README_ZH-HANS.md)
 
 # Набор плагинов для [Noctalia shell](https://noctalia.dev)
 
