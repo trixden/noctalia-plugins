@@ -4,7 +4,7 @@
 
 在 [Noctalia shell](https://noctalia.dev) 中跟踪 DeepSeek API 的额度和余额，以及高峰/非高峰时段。
 
-![Plugin Thumbnail](thumbnail.webp)
+![Plugin Thumbnail](thumbnail_zh-hans.webp)
 
 ## 插件
 
